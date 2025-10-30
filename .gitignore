@@ -1,0 +1,30 @@
+# 忽略构建与缓存目录
+.vs/
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# 忽略配置与内容目录
+Config/
+Content/
+
+# 忽略插件与临时文件
+Plugins/
+.vscode/
+.vsconfig
+*.sln
+
+# 其他常见临时文件
+*.user
+*.log
+*.tmp
+
+# 忽略 UAT/生成缓存
+Script/
+DerivedDataCache/
+*.VC.db
+*.VC.opendb
+
+# 明确保留源码
+!Source/
